@@ -5,7 +5,7 @@ Independent cryptographic audits, constant-time hardening, test vectors, and bug
 ## Contributor License Agreement (CLA)
 Because MRC-AES is dual-licensed (GNU AGPLv3 for open-source use and separate commercial licenses for proprietary enterprise deployments), submitting a Pull Request or patch constitutes your agreement that:
 1. Your contribution is your original work and you have the legal right to submit it.
-2. You grant `[Full Legal Name]` (the project maintainer) a perpetual, worldwide, non-exclusive, irrevocable, royalty-free license to use, modify, redistribute, and re-license your contribution under both **GNU AGPLv3** and commercial licenses.
+2. You grant `Vinicius Ramos Braga` (the project maintainer) a perpetual, worldwide, non-exclusive, irrevocable, royalty-free license to use, modify, redistribute, and re-license your contribution under both **GNU AGPLv3** and commercial licenses.
 
 ## Contribution Guidelines
 - Keep core streaming memory strictly **$O(1)$ (4 MiB RAM target)**.
