@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+title: "MRC-AES (KxSx+p / K5S5+1): Constant-Memory Multi-Residue Cryptographic Streaming and Low-Overhead Shard Dispersal"
+message: "If you use or reference the MRC-AES general method or reference implementation, please cite it using the metadata below."
+type: software
+authors:
+  - family-names: "Ramos Braga"
+    given-names: "Vinicius"
+    email: "braga.vinicius00@gmail.com"
+    city: "London"
+    region: "Ontario"
+    country: "CA"
+version: "4.1.0"
+date-released: "[2026-12-28]"
+license: AGPL-3.0-only
+repository-code: "https://github.com/vramosbraga/mrc-aes"
+keywords:
+  - cryptography
+  - data-at-rest
+  - post-quantum
+  - chinese-remainder-theorem
+  - information-dispersal
+  - constant-memory
+  - aont
+  - backup-encryption
+abstract: >-
+  General method specification and constant-memory (4 MiB RAM) C reference
+  implementation of MRC-AES (KxSx+p, reference profile K5S5+1, binary header
+  magic MKV5) for static data and archival backups (data-at-rest). Combines
+  Whole-File SHA-256 AONT, AES-256-CTR Vernam byte-modular masking, linearly
+  scalable pairwise-coprime multi-residue projection (768 to 2048+ bits under
+  the zero-expansion super-block rule 8B >= k*L), per-chunk Fisher-Yates
+  shuffling with delimiter-free raw concatenation, offline masked cut-length
+  manifests, hashless 64 MiB scrypt authentication, optional strictly single-use
+  Tier 3 offline pads, and low-overhead n+p self-healing shard dispersal
+  (~1.202x in K5S5+1).
