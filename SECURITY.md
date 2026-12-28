@@ -3,7 +3,7 @@
 ## Reporting a Vulnerability
 If you discover a cryptographic weakness, side-channel leak, memory safety issue, or implementation bug in MRC-AES:
 - **Do NOT open a public GitHub issue** with exploit details before coordinated disclosure.
-- Email **`[Email Address]`** with the subject `[SECURITY] MRC-AES Disclosure` including a clear reproduction or mathematical proof.
+- Email **`braga.vinicius00@gmail.com`** with the subject `[SECURITY] MRC-AES Disclosure` including a clear reproduction or mathematical proof.
 - You will receive an acknowledgment within **72 hours** and a coordinated disclosure timeline.
 
 ## Explicit Threat Model & Known Boundaries
